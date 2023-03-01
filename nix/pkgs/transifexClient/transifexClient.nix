@@ -2,7 +2,7 @@
 with python.pkgs;
 buildPythonApplication rec {
   pname = "transifex-client";
-  version = "0.13.9";
+  version = "1.6.5";
 
   propagatedBuildInputs = [
     urllib3 requests python-slugify six setuptools

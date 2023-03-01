@@ -28,6 +28,23 @@ is responsible for starting and stopping processes. `bknix` works with a few lau
 
 ## Usage
 
+On Debian/Ubuntu systems, you can install nix using system packages, then add
+your user (ex: `me`) to the nix-users group:
+
+```
+$ sudo apt install nix-bin
+$ sudo adduser me nix-users
+```
+
+You will have to logout/login to your desktop environment for the new group to
+take effect. You can double-check with the `groups` command that the
+`nix-users` group is there:
+
+```
+$ groups
+me audio video plugdev netdev bluetooth scanner nix-users
+```
+
 For day-to-day usage, one must first launch the services (`mysqld`, `php-fpm`, etc). For example:
 
 ```
